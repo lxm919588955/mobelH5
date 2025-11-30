@@ -1,7 +1,7 @@
 module.exports = {
     plugins: {
         'postcss-px-to-viewport': {
-            viewportWidth: 375, // 设计稿宽度（主流是 375px，若设计稿是 750px 则设为 750）
+            viewportWidth: 750, // 设计稿宽度（主流是 375px，若设计稿是 750px 则设为 750）
             viewportHeight: 667, // 设计稿高度（可选，一般不影响）
             unitPrecision: 5, // 转换后保留的小数位数
             viewportUnit: 'vw', // 目标单位（vw 优先，也可设为 vh）

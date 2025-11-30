@@ -1,14 +1,15 @@
 import Vue from 'vue'
 import VueRouter from 'vue-router'
-import myCom from '../view/my/index'
+import infoList from '../view/infoList/index'
 
 Vue.use(VueRouter)
 
 const routes = [
     {
-        path: '/myCom',
-        name: 'myCom',
-        component: myCom
+        path: '/infoList',
+        name: 'infoList',
+        meta: { title: '共享列表' },
+        component: infoList
     }
 ]
 
